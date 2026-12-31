@@ -42,6 +42,7 @@ pub mod dxfimport;
 mod encode;
 pub mod eps;
 mod export;
+mod flexisign;
 pub(crate) use freehand::{freehand_font, seat_shape};
 
 /// The bytes after which a file that is read whole is refused when it is a FreeHand drawing. Where the

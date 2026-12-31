@@ -24,3 +24,6 @@ rustflags = ["-C", "target-feature=+simd128"]
 # variable replaces these flags.
 [target.aarch64-apple-darwin]
 rustflags = ["-C", "force-unwind-tables=no"]
+
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "link-args=/STACK:16777216"]

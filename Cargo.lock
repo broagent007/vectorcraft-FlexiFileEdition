@@ -9209,6 +9209,7 @@ dependencies = [
  "cfb",
  "chrono",
  "craft-cdr",
+ "craft-cfb",
  "craft-docpath",
  "craft-dwg",
  "craft-font-catalog",

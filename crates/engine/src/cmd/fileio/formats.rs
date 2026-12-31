@@ -1,4 +1,5 @@
 use super::super::{place, unique_name};
+use super::flexisign;
 use super::{
     Result, Session, TEMPLATE_FORMATS, UNSUPPORTED, Unsupported, Value, bad, bundles, cmx, dxf, dxfimport, eps, hpgl, in_order, json, load, metafile,
     native, pdf, screens, svg, text, unsupported,
@@ -658,6 +659,7 @@ pub const FORMATS: &[Format] = &[
     reader("psb", "PSB", &["psb"], "image/x-psb", true, Reader::Source(super::load::read_psd)),
     // PostScript programs, read as EPS files are; Print to PostScript writes them, exports don't.
     reader("ps", "PostScript", &["ps"], "application/postscript", false, Reader::Source(eps::read)),
+    reader("flexisign", "FlexiSIGN", &["fs"], "application/x-flexisign", false, Reader::Source(flexisign::read)),
     // ZSoft PCX images, read by `pcxread` and stored as PNG; exports don't write them.
     reader("pcx", "PCX", &["pcx"], "image/x-pcx", true, Reader::Image(in_order::read)),
     // Pixar picture files, read by `pxrread` and stored as PNG; exports don't write them.
@@ -809,6 +811,7 @@ pub const OPEN_EXTS: &[&str] = &[
     "eps",
     "epsf",
     "ps",
+    "fs",
     "af",
     "afdesign",
     "afpub",
@@ -932,6 +935,7 @@ pub const PLACE_EXTS: &[&str] = &[
     "eps",
     "epsf",
     "ps",
+    "fs",
     "af",
     "afdesign",
     "afpub",

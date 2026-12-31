@@ -89,6 +89,7 @@ vectorcraft-plugins = { workspace = true }
 vectorcraft-affinity = { workspace = true }
 vectorcraft-freehand = { workspace = true }
 craft-cdr = { workspace = true }
+craft-cfb = { workspace = true }
 vectorcraft-script = { workspace = true }
 vectorcraft-scriptcheck = { workspace = true }
 vectorcraft-js = { workspace = true }
