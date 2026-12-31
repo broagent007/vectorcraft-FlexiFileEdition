@@ -1,3 +1,25 @@
+# VectorCraft ? FlexiSIGN (`.fs`) File Edition
+
+An independent community fork of [storytold/vectorcraft](https://github.com) adding **native, pure-Rust FlexiSIGN (`.fs`) file import support**.
+
+### What's Added in This Fork
+- **Native `.fs` File Importer (`crates/engine/src/cmd/fileio/flexisign.rs`):** Opens and places FlexiSIGN (`.fs`) files directly in-memory with zero external tools or Python dependencies.
+- **Full Vector & Text Outline Decoding:** Supports standard cubic B?zier paths (`0x0d90`), mixed-segment text and dimension outlines (`0x0d90010d`), native `ARectangle` primitives (`0x0d900169`), color palettes, solid brushes, and pen strokes.
+- **Compound Path Cutouts & Embedded Rasters:** Groups nested inner holes (such as letter counters) using even-odd fill rules and extracts embedded `AOleObject` bitmaps and `ABitmap` RGB photos.
+
+### Quick Start (Windows x64)
+1. Download the latest portable ZIP from **[Releases](https://github.com)**.
+2. Extract the archive and launch `vectorcraft.exe`.
+3. Open or drag-and-drop any `.fs` file via **File ? Open** or **File ? Place**.
+
+### Support This Fork
+If this FlexiSIGN (`.fs`) importer saved you time or helped recover legacy sign-making files, you can support ongoing maintenance and format improvements:
+- **PayPal:** [paypal.me/YourPayPalUsername](https://paypal.comYourPayPalUsername)
+
+*(Donations directly support the maintenance of this `.fs` fork and are independent of the upstream ArtCraft / VectorCraft team. FlexiSIGN is a trademark of SA International.)*
+
+---
+
 <p align="center">
   <a href="https://getartcraft.com/">
     <picture>
