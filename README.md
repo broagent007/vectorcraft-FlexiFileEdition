@@ -1,4 +1,4 @@
-# VectorCraft ? FlexiSIGN (`.fs`) File Edition
+﻿# VectorCraft ? FlexiSIGN (`.fs`) File Edition
 
 An independent community fork of [storytold/vectorcraft](https://github.com) adding **native, pure-Rust FlexiSIGN (`.fs`) file import support**.
 
@@ -14,7 +14,7 @@ An independent community fork of [storytold/vectorcraft](https://github.com) add
 
 ### Support This Fork
 If this FlexiSIGN (`.fs`) importer saved you time or helped recover legacy sign-making files, you can support ongoing maintenance and format improvements:
-- **PayPal:** [paypal.me/YourPayPalUsername](https://paypal.comYourPayPalUsername)
+- **PayPal:** [paypal.me/JVBRYAN](https://paypal.me/JVBRYAN)
 
 *(Donations directly support the maintenance of this `.fs` fork and are independent of the upstream ArtCraft / VectorCraft team. FlexiSIGN is a trademark of SA International.)*
 
@@ -480,3 +480,4 @@ Forks and modified versions must remove them.
   <a href="https://getartcraft.com/"><img alt="ArtCraft" src="docs/brand/artcraft-mark.svg" width="28"></a><br>
   <sub>Made by the <a href="https://getartcraft.com/">ArtCraft</a> team and community.</sub>
 </p>
+
